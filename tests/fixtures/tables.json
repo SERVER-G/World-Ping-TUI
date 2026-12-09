@@ -1,0 +1,70 @@
+[
+  [
+    [
+      "#1",
+      "Example (JP) / Tokyo",
+      "0 0",
+      "0 km",
+      "Synthetic fixture",
+      "3 ms",
+      "4 ms",
+      "6 ms",
+      "3,4,5,6,3,4,5,6,3,4"
+    ],
+    [
+      "#2",
+      "Example (SG) / Singapore",
+      "0 0",
+      "0 km",
+      "Synthetic fixture",
+      "80 ms",
+      "81 ms",
+      "83 ms",
+      "80,81,82,83,80,81,82,83,80,81"
+    ],
+    [
+      "#3",
+      "Example (DE) / Frankfurt",
+      "0 0",
+      "0 km",
+      "Synthetic fixture",
+      "240 ms",
+      "241 ms",
+      "243 ms",
+      "240,241,242,243,240,241,242,243,240,241"
+    ],
+    [
+      "#4",
+      "Example (US) / Seattle",
+      "0 0",
+      "0 km",
+      "Synthetic fixture",
+      "110 ms",
+      "111 ms",
+      "113 ms",
+      "110,111,112,113,110,111,112,113,110,111"
+    ],
+    [
+      "#5",
+      "Example (ZA) / Johannesburg",
+      "0 0",
+      "0 km",
+      "Synthetic fixture",
+      "300 ms",
+      "301 ms",
+      "303 ms",
+      "300,301,302,303,300,301,302,303,300,301"
+    ],
+    [
+      "#6",
+      "Example (AU) / Sydney",
+      "0 0",
+      "0 km",
+      "Synthetic fixture",
+      "140 ms",
+      "141 ms",
+      "143 ms",
+      "140,141,142,143,140,141,142,143,140,141"
+    ]
+  ]
+]

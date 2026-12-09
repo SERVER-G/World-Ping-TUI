@@ -1,0 +1,12 @@
+.venv/
+venv/
+meter-ping-env/
+__pycache__/
+*.py[cod]
+*.log
+world-ping-*.csv
+results/
+logs/
+meter-ping-debug/
+servers.json
+.DS_Store
