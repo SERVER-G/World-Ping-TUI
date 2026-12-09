@@ -1,5 +1,11 @@
 # World Ping TUI
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Platform](https://img.shields.io/badge/Platform-Linux-blue)
+![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB)
+![GitHub Release](https://img.shields.io/github/v/release/SERVER-G/World-Ping-TUI)
+[![CI](https://github.com/SERVER-G/World-Ping-TUI/actions/workflows/ci.yml/badge.svg)](https://github.com/SERVER-G/World-Ping-TUI/actions/workflows/ci.yml)
+
 [English](README.en.md) · [利用ガイド](docs/usage.md) · [技術仕様](docs/architecture.md) · [トラブルシューティング](docs/troubleshooting.md)
 
 Meter.net の [World Ping Test](https://www.meter.net/tools/world-ping-test/) を Linux のターミナルから実行する、htop / btop 風の非公式 TUI クライアントです。
