@@ -1,18 +1,40 @@
 name: Offline checks
+
 on:
   push:
   pull_request:
+  workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
   smoke:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+
     strategy:
+      fail-fast: false
       matrix:
         python-version: ['3.9', '3.11', '3.13']
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Setup Python
+        uses: actions/setup-python@v7.1.0
         with:
           python-version: ${{ matrix.python-version }}
-      - run: bash tests/smoke.sh
+
+      - name: Show environment
+        run: |
+          git --version
+          git rev-parse HEAD
+          git rev-parse --show-object-format
+          python3 --version
+
+      - name: Run offline smoke tests
+        run: bash tests/smoke.sh
