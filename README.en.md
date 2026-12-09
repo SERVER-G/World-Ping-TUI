@@ -40,4 +40,10 @@ Keys: arrows / PageUp / PageDown / Home / End to navigate, Tab to switch views, 
 
 The tool depends on the site's internal DOM and JavaScript state, which can change. It does not run ICMP ping, force IPv4/IPv6, or provide an official API. Server metadata is supplied by the site. The number of servers may vary. Repeated scans should be used responsibly and in accordance with the service's applicable conditions. The service and measurement endpoints receive your source IP address.
 
-Offline fixtures are synthetic. No Meter.net page source, images, or private measurement logs are redistributed. This project is not affiliated with or endorsed by Meter.net. No project license has been selected yet; the repository owner should choose one before distribution or inviting contributions.
+Offline fixtures are synthetic. No Meter.net page source, images, or private measurement logs are redistributed. This project is not affiliated with or endorsed by Meter.net. 
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+Copyright (c) 2026 SERVER-G Group.
