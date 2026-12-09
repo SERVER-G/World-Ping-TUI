@@ -2,7 +2,8 @@
 
 [English](README.en.md) · [利用ガイド](docs/usage.md) · [技術仕様](docs/architecture.md) · [トラブルシューティング](docs/troubleshooting.md)
 
-Meter.net の [World Ping Test](https://www.meter.net/tools/world-ping-test/) を Linux のターミナルから実行する、htop / btop 風の非公式 TUI クライアントです。ヘッドレス Chromium で公式ページの測定処理を実行し、世界各地の測定先への WebSocket RTT をリアルタイムに表示します。GUI や X Server は不要です。
+Meter.net の [World Ping Test](https://www.meter.net/tools/world-ping-test/) を Linux のターミナルから実行する、htop / btop 風の非公式 TUI クライアントです。
+ヘッドレス Chromium で公式ページの測定処理を実行し、世界各地の測定先への WebSocket RTT をリアルタイムに表示します。GUI や X Server は不要です。
 
 > Meter.net の公式製品ではありません。測定値は ICMP Ping ではなく、WebSocket メッセージの往復時間です。利用可能な測定先はサイトの状態によって変わります。
 
@@ -66,7 +67,8 @@ source ~/meter-ping-env/bin/activate
 ./world-ping-tui.sh --interval 60
 ```
 
-`--interval 60` は測定終了後 60 秒待って次の測定を開始する設定です。60 秒ごとに必ず開始する固定周期ではありません。間隔は 0（単発）または 30 秒以上を指定できます。公共の測定設備のため、必要な頻度でのみ使用してください。
+`--interval 60` は測定終了後 60 秒待って次の測定を開始する設定です。60 秒ごとに必ず開始する固定周期ではありません。
+間隔は 0（単発）または 30 秒以上を指定できます。公共の測定設備のため、必要な頻度でのみ使用してください。
 
 ## 操作
 
@@ -101,7 +103,8 @@ bash tests/smoke.sh
 ./world-ping-tui.sh --demo-html tests/fixtures/demo.html
 ```
 
-デモの 6 拠点は架空のテストデータです。デモでは外部測定を行いません。実サイトの保存済み HTML も信頼できる自分のファイルに限って指定できます。デモ時はサイト内部のサーバー一覧を読み込まないため、ホスト名・ポートは取得できません。
+デモの 6 拠点は架空のテストデータです。デモでは外部測定を行いません。実サイトの保存済み HTML も信頼できる自分のファイルに限って指定できます。
+デモ時はサイト内部のサーバー一覧を読み込まないため、ホスト名・ポートは取得できません。
 
 ## Documentation
 
@@ -114,10 +117,11 @@ bash tests/smoke.sh
 
 ## Notes
 
-サイト内部の DOM / JavaScript 変数に依存するため、Meter.net の仕様変更で動作しなくなることがあります。測定先の国・都市・座標はサイト提供情報であり、実際の物理位置や IP の経路を独立に検証するものではありません。アクセス先には測定元の IP アドレスが通知されます。ログ・CSV・診断 HTML は公開前に確認してください。
+サイト内部の DOM / JavaScript 変数に依存するため、Meter.net の仕様変更で動作しなくなることがあります。
+測定先の国・都市・座標はサイト提供情報であり、実際の物理位置や IP の経路を独立に検証するものではありません。
+アクセス先には測定元の IP アドレスが通知されます。ログ・CSV・診断 HTML は公開前に確認してください。
 
 ## License & attribution
 
-本クライアントは Meter.net および測定サーバー提供事業者の非公式クライアントです。測定サービス・サイトのコードや名称の権利は各権利者に帰属します。Meter.net の HTML、JavaScript、画像、実測ログは本リポジトリに再配布していません。
-
-本リポジトリのライセンスは未指定です。公開者が配布・改変・再利用の条件を決めたうえで `LICENSE` を追加してください。
+本クライアントは Meter.net および測定サーバー提供事業者の非公式クライアントです。
+測定サービス・サイトのコードや名称の権利は各権利者に帰属します。Meter.net の HTML、JavaScript、画像、実測ログは本リポジトリに再配布していません。
