@@ -40,3 +40,15 @@ GitHub の About 欄の候補：
 > A btop-style Linux TUI for Meter.net World Ping Test with live RTT, automatic re-scans and CSV export.
 
 Topics 候補: `tui`, `networking`, `latency`, `websocket`, `linux`, `playwright`, `curses`。
+
+## ポータブル版のビルドと公開
+
+リリースには Linux x86_64 向けの完全オフライン tarball(Python 3.12 + Playwright + Chromium 同梱)を添付する。
+
+```bash
+VERSION=v3.1.0 bash build/package.sh build/dist   # ビルド(数分、ネットワーク必要)
+WITH_TTY=1 bash build/test-package.sh build/dist/world-ping-tui tests/fixtures  # オフライン検証
+git tag v3.1.0 && git push origin v3.1.0          # タグ push で CI がビルド・検証・公開
+```
+
+`v*` タグの push で GitHub Actions がビルド、オフライン検証、リリース公開まで行う(`.github/workflows/release.yml`)。手元でビルドした成果物をそのまま添付することもできる。同梱ライブラリのライセンス表記は `THIRD-PARTY-NOTICES/` に自動で収集されるため、成果物から削除しないこと。

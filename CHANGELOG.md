@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.1.0 (Portable offline bundle)
+
+- Releases に Linux x86_64 向けの完全オフライン tarball を追加。Python 3.12(python-build-standalone)、Playwright、Chromium(本体と headless shell)を同梱し、venv や Playwright のインストールなしで実行可能。
+- `run-tui.sh` / `run-cli.sh` ランチャーと `--doctor` 環境診断コマンドを同梱。
+- Chromium の BSD-3 LICENSE(同梱バージョンと一致)、headless shell のライセンス、Python(PSF)、Playwright(Apache-2.0)など全同梱ライブラリのライセンス表記を `THIRD-PARTY-NOTICES/` に収録。Chromium の全サードパーティ表記は同梱ブラウザ内蔵の chrome://credits で確認可能。
+- タグ push でビルド・オフライン検証・リリース公開を自動化する GitHub Actions ワークフローを追加。
+
 ## 3.0.1 (GitHub packaging)
 
 - TUI v3 を公開用 `world-ping-tui.sh` として整理。

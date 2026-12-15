@@ -48,6 +48,20 @@ Tab View | o Sort | r Restart | x Stop | s CSV | q Quit
 - 単発測定と自動再測定。測定ごとに独立プロセスを使用し、ドライバー異常時も TUI を維持。
 - CSV 保存、診断ログ、オフライン再生。非対話型 CLI も同梱。
 
+## ポータブル版(実行ファイル単体)
+
+Python や venv のセットアップが不要な完全オフライン版を Releases で配布しています。展開して実行するだけです。
+
+```bash
+tar xzf world-ping-tui-v3.1.0-linux-x86_64.tar.gz
+cd world-ping-tui
+./run-tui.sh
+```
+
+- 同梱物: Python 3.12、Playwright、Chromium(セットアップにネットワーク不要)
+- 動作要件: Linux x86_64、glibc 2.17 以上。最小構成のディストリビューションでは `./run-tui.sh --doctor` で不足ライブラリを診断できます。
+- 詳細は[ポータブル版ガイド](build/README-bin.md)を参照してください。
+
 ## Quick start
 
 Linux (Ubuntu / Debian 系を想定)、Python 3.9 以上（3.11 以上推奨）、Bash、curses 対応の端末が必要です。Playwright が対応する OS / CPU アーキテクチャを使用してください。

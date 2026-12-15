@@ -18,6 +18,18 @@ An unofficial htop/btop-style Linux terminal interface for [Meter.net World Ping
 - Interactive sorting, selection, CSV export, and offline replay.
 - A separate non-interactive CLI supporting table, CSV, TSV and JSON output.
 
+## Portable bundle (single download)
+
+A fully offline bundle is published on the Releases page: no Python setup, no virtual environment, and no network access needed for installation. Unpack and run.
+
+```bash
+tar xzf world-ping-tui-v3.1.0-linux-x86_64.tar.gz
+cd world-ping-tui
+./run-tui.sh
+```
+
+It ships Python 3.12, Playwright and Chromium. Requires Linux x86_64 with glibc 2.17+; run `./run-tui.sh --doctor` if shared libraries are missing on minimal distributions. See [the bundle guide](build/README-bin.md) for details.
+
 ## Install and run
 
 On a Playwright-supported Linux distribution (Ubuntu/Debian example), use Python 3.9+ (3.11+ recommended) and a terminal with curses support.

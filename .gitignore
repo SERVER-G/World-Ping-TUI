@@ -10,3 +10,4 @@ logs/
 meter-ping-debug/
 servers.json
 .DS_Store
+build/dist/
