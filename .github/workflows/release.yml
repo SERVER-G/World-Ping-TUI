@@ -9,7 +9,17 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout the tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # actions/checkout fetches the exact tag commit by SHA, which this
+          # repository's git endpoint rejects; a tag-name clone always works.
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git clone --quiet --depth 1 --branch "$GITHUB_REF_NAME" \
+            "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
+            "$GITHUB_WORKSPACE"
+          git -C "$GITHUB_WORKSPACE" log --oneline -1
       - name: Install tmux for the TTY smoke test
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends tmux
       - name: Build offline bundle
